@@ -42,7 +42,7 @@ jobs:
           echo $URL | xargs curl --max-time 20 --connect-timeout 20 --fail --output ${{ env.ARCHIVE_NAME }}
 
       - name: Commit and push archive
-        uses: EndBug/add-and-commit@v9
+        uses: EndBug/add-and-commit@v11
         with:
           message: Add ${{ env.ARCHIVE_NAME }}
           default_author: github_actions
