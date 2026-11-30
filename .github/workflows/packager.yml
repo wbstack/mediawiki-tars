@@ -27,7 +27,7 @@ jobs:
         run: echo "ARCHIVE_NAME=${{ github.event.inputs.name }}-${{ env.TIMESTAMP }}-${{ inputs.ref }}.tar.gz" >> $GITHUB_ENV
 
       - name: Check out extension
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           submodules: true
           repository: wikimedia/mediawiki-extensions-${{ github.event.inputs.name }}
@@ -41,7 +41,7 @@ jobs:
         working-directory: ./repos/extension
 
       - name: Check out this repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           path: ./repos/release
           # Requires "Read and write permissions" in Actions > General > Workflow permissions

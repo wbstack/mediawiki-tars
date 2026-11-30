@@ -27,7 +27,7 @@ jobs:
         run: echo "ARCHIVE_NAME=${{ github.event.inputs.name }}-${{ env.TIMESTAMP }}-${{ inputs.ref }}.tar.gz" >> $GITHUB_ENV
 
       - name: Check out this repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
         with:
           # Requires "Read and write permissions" in Actions > General > Workflow permissions
           token: ${{ secrets.GITHUB_TOKEN }}
