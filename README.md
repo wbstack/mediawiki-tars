@@ -6,7 +6,7 @@ These tarballs contain Wikibase releases, cloned with submodules but stripped of
 
 ## How to use
 > [!NOTE]
-> In most cases you will want to use [`archiver`](https://github.com/wbstack/mediawiki-tars/actions/workflows/archiver.yml). [`packager`](https://github.com/wbstack/mediawiki-tars/actions/workflows/packager.yml) is provided for situations when the release you want is not available in the [mediawiki.org ExtensionDistributor](https://www.mediawiki.org/wiki/Special:ExtensionDistributor/ExtensionDistributor).
+> In most cases you will want to use [`archiver`](https://github.com/wbstack/mediawiki-tars/actions/workflows/archiver.yml). [`packager`](https://github.com/wbstack/mediawiki-tars/actions/workflows/packager.yml) is provided for situations when the release you want is not available in the [mediawiki.org ExtensionDistributor](https://www.mediawiki.org/wiki/Special:ExtensionDistributor/ExtensionDistributor). However, it currently has issues pulling Wikibase submodules due to Phabricator's strict rate limiting.
 
 - Run the [`archiver`](https://github.com/wbstack/mediawiki-tars/actions/workflows/archiver.yml) GitHub Action workflow to download a new tarball from the [mediawiki.org ExtensionDistributor](https://www.mediawiki.org/wiki/Special:ExtensionDistributor/ExtensionDistributor).
 - Run the [`packager`](https://github.com/wbstack/mediawiki-tars/actions/workflows/packager.yml) GitHub Action workflow to create a new tarball from a checked out git repository.
